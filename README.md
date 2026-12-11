@@ -145,6 +145,8 @@ Creators, AI song makers, cover artists, labels needing streaming ready masters 
 
 We can build the same class of AI mastering application for your brand, with your own UI, your colors, your presets, your pricing. SaaS B2B white label available: your brand, your UI, your pricing, API and credits. Custom build by RichKeyRick, contact via https://richkeyrick.com
 
+Pricing: Indonesia local B2B mastering system complete with Midtrans multi payment gateway Rp3.000.000. International B2B USD 5,000 equivalent, payment gateway handled by buyer or via Stripe, PayPal, or Gumroad.
+
 ## FAQ and ethics
 
 **Is engine open source?** No, showcase only, engine closed and sold. **Guaranteed hit?** No, honest mastering math. **Streaming safe?** -14 LUFS, -1.0 dBTP target.
